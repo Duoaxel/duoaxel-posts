@@ -1,0 +1,27 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "duoaxel-posts",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "duoaxel-posts",
+        "run",
+        "dev"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "duoaxel-prod",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "duoaxel-posts",
+        "run",
+        "start"
+      ],
+      "port": 3000
+    }
+  ]
+}
