@@ -1,0 +1,30 @@
+{
+  "name": "duoaxel-posts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "token:longo": "node scripts/token-longo.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.11.0",
+    "@supabase/supabase-js": "^2.120.1",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.2",
+    "typescript": "^5"
+  }
+}

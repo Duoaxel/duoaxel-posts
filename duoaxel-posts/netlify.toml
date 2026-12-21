@@ -1,0 +1,7 @@
+# Hospedagem do painel. O adaptador do Next.js é instalado sozinho pela Netlify.
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"

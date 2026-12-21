@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-label="Duoaxel">
+  <defs>
+    <linearGradient id="duoaxel-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#duoaxel-bg)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="13.25" fill="none" stroke="#93C5FD" stroke-opacity="0.32" stroke-width="1.5" />
+  <path d="M19 18h14.5C43.16 18 49 23.62 49 32s-5.84 14-15.5 14H19V18Zm7 6.2v15.6h7.2c5.35 0 8.6-3.02 8.6-7.8s-3.25-7.8-8.6-7.8H26Z" fill="#FFFFFF" />
+  <rect x="19" y="29.5" width="12.5" height="5" rx="1.2" fill="#93C5FD" />
+</svg>
